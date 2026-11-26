@@ -67,3 +67,6 @@
     font-size: 20px;
     cursor: pointer;
 }
+.submit-group input[type="submit"]:hover {
+    background-color: #0055c2;
+}

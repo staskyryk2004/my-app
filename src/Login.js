@@ -15,24 +15,25 @@ function handleChecked(e){
 }
 function handleSubmit(e){
     e.preventDefault();
+    alert("Дані введено правильно!");
 }
 return(
     <>
-    <div class="login-container">
+    <div className="login-container">
      <h2>Форма для входу в аккаунт</h2>
     <form onSubmit={handleSubmit}>
-        <div class="form-group">
+        <div className="form-group">
          <label>Ввести логін:</label>
         <input type="text" value={login} onChange={handleLogin}></input><br></br>   
         </div>
-        <div class="form-group">
+        <div className="form-group">
          <label>Ввести пароль:</label>
         <input type="password" value={password} onChange={handlePassword}></input><br></br>   
         </div>
-        <div class="form-group checkbox-group">
+        <div className="form-group checkbox-group">
         <input type="checkbox" checked={checked} onChange={handleChecked}></input><label>Запамятати мене</label><br></br>
         </div>
-        <div class="submit-group">
+        <div className="submit-group">
           <input type="submit" value="Увійти"></input>   
         </div>
     </form>   
